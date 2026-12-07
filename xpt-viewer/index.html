@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../assets/analytics.js"></script>
+    <title>XPT Viewer: open SAS transport (.xpt) files in Chrome and Edge | Zinger</title>
+    <meta name="description" content="XPT Viewer is a free Chrome and Edge extension that opens SAS transport (.xpt) files in the browser: variables and labels, sort and search, CSV export. It sends nothing to us automatically.">
+    <link rel="canonical" href="https://zingersoftwaresolutions.com/xpt-viewer/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zinger Software Solutions">
+    <meta property="og:title" content="XPT Viewer: open SAS transport (.xpt) files in Chrome and Edge | Zinger">
+    <meta property="og:description" content="XPT Viewer is a free Chrome and Edge extension that opens SAS transport (.xpt) files in the browser: variables and labels, sort and search, CSV export. It sends nothing to us automatically.">
+    <meta property="og:url" content="https://zingersoftwaresolutions.com/xpt-viewer/">
+    <meta name="theme-color" content="#0a1020">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='8' fill='%230f1a30'/%3E%3Cpath d='M10 10.5h12L10 21.5h12' fill='none' stroke='%234ecdc4' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="status-strip">Zinvera for CPA firms is coming soon — <!-- ZINVERA-APP-LINK: switch to https://zinvera.app/early-access at launch --><a href="mailto:admin@zingersoftwaresolutions.com?subject=Notify%20me%20about%20Zinvera&amp;body=Please%20let%20me%20know%20when%20the%20Zinvera%20pilot%20opens.%0A%0AName%3A%20%0AFirm%3A%20">get notified</a></div>
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main">
+            <a href="../index.html" class="brand"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="zg-h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ecdc4"/><stop offset="1" stop-color="#1e8449"/></linearGradient></defs><rect x="1" y="1" width="30" height="30" rx="8" fill="#0f1a30" stroke="url(#zg-h)" stroke-width="2"/><path d="M10 10.5h12L10 21.5h12" fill="none" stroke="url(#zg-h)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-text">Zinger<small>Software &amp; consulting</small></span></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../services.html">Services</a></li>
+                <li><button class="dd-btn is-current" type="button" aria-expanded="false" aria-controls="products-menu">Products <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+                    <ul class="dropdown" id="products-menu"><li><a href="../zinvera.html">Zinvera<span>AI-assisted tax return review · coming soon</span></a></li><li><a href="../zinpulse.html">ZinPulse<span>AI workout coach · Android (iPhone coming soon)</span></a></li><li><a href="https://honest-odds.com/" target="_blank" rel="noopener">Honest Odds<span>AI college-admissions strategy · live</span></a></li><li><a href="../xslt-bridge/">XSLT Bridge<span>Keep XSLT web apps working in Chrome and Edge</span></a></li><li class="dd-sep" role="separator"></li><li><a href="../products.html">All products<span>Everything Zinger builds, side by side</span></a></li></ul></li>
+                <li><a href="../zinari.html">Zinari</a></li><li><a href="../how-we-build.html">How we build</a></li><li><a href="../resources.html">Resources</a></li>
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">XPT Viewer · free browser extension</span>
+                <h1>XPT Viewer</h1>
+                <p>Open SAS transport (.xpt) files right in Chrome or Edge. No SAS session, no desktop install, no upload to a website.</p>
+                <p class="mt-1"><strong>Coming soon to the Chrome Web Store and Edge Add-ons.</strong></p>
+            </div>
+        </section>
+
+        <section class="section">
+        <div class="container prose-wide">
+            <p>XPT Viewer is made for statistical programmers, data managers and reviewers who work with SDTM and ADaM datasets and need a quick look at a file. Click the XPT Viewer button in the toolbar, then drop one or more .xpt files on the page.</p>
+
+            <div class="grid grid-2 mt-2">
+                <div class="card"><h3>Data and variables</h3><p>Opens SAS XPORT version 5 and version 8 files, including files with several datasets. Shows every variable's name, label, type, length, format and informat.</p></div>
+                <div class="card"><h3>SAS-style values</h3><p>Shows SAS missing values as SAS does (. ._ .A to .Z) and common date and time formats such as DATE9. and E8601DA., with a switch to see raw values.</p></div>
+                <div class="card"><h3>Sort, search, export</h3><p>Sort by any column, search all variables or one variable, and export the current view, sorted and filtered, to CSV.</p></div>
+                <div class="card"><h3>Large files, several at once</h3><p>Opens several files at once, each in its own tab. Only the visible rows are drawn, so large files stay smooth: we tested a 1.3 GB file of over 11 million rows.</p></div>
+            </div>
+
+            <figure class="mt-3" style="margin-left:0;margin-right:0"><img src="../assets/img/xpt-viewer-table.png" width="1280" height="800" loading="lazy" alt="XPT Viewer showing an ADSL dataset as a table, with variable names and labels in the column headers" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border)"><figcaption class="shot-caption" style="text-align:left">Data view with labels under each variable name</figcaption></figure>
+            <div class="gallery mt-2">
+                <figure><img src="../assets/img/xpt-viewer-variables.png" width="1280" height="800" loading="lazy" alt="XPT Viewer variables view listing each variable's name, label, type, length, format and position" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border)"><figcaption>Variables view: name, label, type, length, format, informat</figcaption></figure>
+                <figure><img src="../assets/img/xpt-viewer-search.png" width="1280" height="800" loading="lazy" alt="XPT Viewer searching an LB dataset for one subject, showing the matching rows" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border)"><figcaption>Search across all variables or one variable</figcaption></figure>
+            </div>
+            <p class="muted small mt-1">Screens shown with public CDISC pilot data.</p>
+
+            <h2 class="mt-3" style="font-size:1.6rem">Privacy</h2>
+            <p>The file is read on your computer and shown inside the extension. XPT Viewer sends nothing to us automatically. It asks for no browser permissions, makes no network requests and keeps no copy of your data. See the <a href="privacy/">XPT Viewer privacy policy</a>.</p>
+
+            <h2 class="mt-3" style="font-size:1.6rem">Not supported yet</h2>
+            <p>sas7bdat files, CPORT files, Dataset-JSON and define.xml. For define.xml in the browser, see <a href="../xslt-bridge/define-xml-chrome-edge/">View CDISC define.xml in Chrome and Edge</a>.</p>
+
+            <h2 class="mt-3" style="font-size:1.6rem">Free, from a clinical programming team</h2>
+            <p>XPT Viewer is free. It is made by Zinger Software Solutions, which has provided clinical programming, biostatistics and technical staffing services since 2013. XPT Viewer is not affiliated with or endorsed by SAS Institute Inc.</p>
+            <div class="btn-row mt-1">
+                <a href="../services.html#programming" class="btn btn-primary">Clinical programming services</a>
+                <a href="../contact.html#contact-form" class="btn btn-outline">Ask a question</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="brand"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="zg-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ecdc4"/><stop offset="1" stop-color="#1e8449"/></linearGradient></defs><rect x="1" y="1" width="30" height="30" rx="8" fill="#0f1a30" stroke="url(#zg-f)" stroke-width="2"/><path d="M10 10.5h12L10 21.5h12" fill="none" stroke="url(#zg-f)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-text">Zinger Software Solutions<small>Software &amp; consulting</small></span></a>
+                    <p>Software development and consulting since 2013: clinical programming, biostatistics and technical staffing, plus custom software built around your workflow.</p>
+                    <p>We also build our own products: AI tools that show their work.</p>
+                    <p>admin@zingersoftwaresolutions.com · Apex, NC</p>
+                    <p class="li-follow-row"><a href="https://www.linkedin.com/company/10407771/?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=linkedin-follow" class="li-follow" target="_blank" rel="noopener" aria-label="Follow Zinger on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Follow Zinger on LinkedIn</span></a> <a href="https://www.linkedin.com/company/10407771/posts/?utm_source=website&amp;utm_medium=link&amp;utm_campaign=newsletter-zinger-notes" class="li-notes" target="_blank" rel="noopener">Read Zinger Notes, our monthly newsletter on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <a href="../services.html#staffing">Technical Staffing</a>
+                    <a href="../services.html#programming">Statistical Programming</a>
+                    <a href="../services.html#consulting">Strategic Consulting</a>
+                    <a href="../services.html#custom">Custom Software</a>
+                </div>
+                <div>
+                    <h4>Products</h4>
+                    <a href="../zinvera.html">Zinvera</a>
+                    <a href="../zinpulse.html">ZinPulse</a>
+                    <a href="https://honest-odds.com/" target="_blank" rel="noopener">Honest Odds</a>
+                    <a href="../xslt-bridge/">XSLT Bridge</a>
+                    <a href="../products.html">All products</a>
+                </div>
+                <div>
+                    <h4>AI</h4>
+                    <a href="../zinari.html">Zinari</a>
+                    <a href="../how-we-build.html">How we build AI</a>
+                    <a href="../responsible-ai.html">Responsible AI</a>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <a href="../about.html">About</a>
+                    <a href="../resources.html">Resources</a>
+                    <a href="../contact.html">Contact</a>
+                    <a href="../sitemap.html">Sitemap</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zinger Software Solutions, Inc. All rights reserved.</p>
+                <p><a href="../privacy.html" style="color:inherit">Privacy</a> · <a href="../responsible-ai.html" style="color:inherit">Responsible AI</a> · <a href="../xslt-bridge/privacy/" style="color:inherit">XSLT Bridge privacy</a> · <a href="../xpt-viewer/privacy/" style="color:inherit">XPT Viewer privacy</a> · <a href="../zinpulse/privacy/" style="color:inherit">ZinPulse privacy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/site.js" defer></script>
+</body>
+</html>
