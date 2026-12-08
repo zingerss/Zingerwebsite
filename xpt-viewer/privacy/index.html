@@ -52,27 +52,28 @@
             <p><strong>Who we are.</strong> XPT Viewer is a free browser extension published by Zinger Software Solutions, Inc., Apex, North Carolina, USA ("we"). Contact: <a href="mailto:privacy@zingersoftwaresolutions.com">privacy@zingersoftwaresolutions.com</a>.</p>
 
             <h2>Summary</h2>
-            <p>XPT Viewer opens the SAS transport (.xpt) files you choose and shows them inside your browser. It sends nothing to us automatically. It makes no network requests and has no analytics, telemetry, advertising, crash reporting or license server. It asks for extra browser permissions only if you turn on opening .xpt files from define files and “Open with” (see below).</p>
+            <p>XPT Viewer opens the SAS transport (.xpt) files you choose and shows them inside your browser. It sends nothing to us automatically. It makes no network requests and has no analytics, telemetry, advertising, crash reporting or license server. At install it asks only for the “scripting” permission, which shows no warning and lets it set up the optional link script described below. It asks for more browser permissions only if you turn on opening .xpt files from define files and “Open with” (see below).</p>
 
             <h2>What the extension processes, and where</h2>
             <ul>
                 <li><strong>Files you open.</strong> The files you drop on the viewer page or pick with "Open .xpt files". If you turn on the optional define-file feature, also the local .xpt files you click in a define.xml or define.html saved on your computer, or open with “Open with” Chrome or Edge. The file is read and shown inside the extension page in your browser, on your computer. It is not sent to us or to anyone else.</li>
                 <li><strong>Submission pre-check.</strong> Runs inside the viewer page on your computer. The report leaves the page only if you click "Copy" or "Save as CSV".</li>
                 <li><strong>Nothing of yours is stored.</strong> The extension keeps no copy of your files and uses no cookies or tracking. Closing the viewer tab clears the data from memory. In the browser's local storage on your computer it keeps only how many times files were opened and whether you dismissed the "Rate it" link.</li>
-                <li><strong>No access to websites or your browsing.</strong> The extension has no permission to read web pages, your tabs or your browsing history. (If you turn on the optional define-file feature, a small script runs on local .html and .xml files on your computer; see below.)</li>
+                <li><strong>No access to websites or your browsing.</strong> The extension has no permission to read websites you visit, your tabs or your browsing history. If you turn on the optional define-file feature, it gets access to files on your computer only (file:// addresses), as described below.</li>
             </ul>
 
             <h2>Optional permissions (off until you turn them on)</h2>
             <p>The feature “Open .xpt files from define files and Open with” is off when you install XPT Viewer. When you click "Turn on", your browser asks you to allow:</p>
             <ul>
-                <li><strong>Access to files on your computer</strong> (together with the browser's "Allow access to file URLs" switch, which you turn on yourself), so the viewer can read the local .xpt file you clicked or opened.</li>
-                <li><strong>"Manage your downloads"</strong>, used only to stop the browser downloading a local .xpt file and show it in the viewer instead. Other downloads are not touched or read.</li>
+                <li><strong>Access to files on your computer</strong> (file:// addresses, together with the browser's "Allow access to file URLs" switch, which you turn on yourself). The browser grants this for all local files; XPT Viewer uses it only to read the .xpt file you clicked or opened, and to run the link script described below.</li>
+                <li><strong>"Manage your downloads"</strong>, used only to stop the browser downloading a local .xpt file (removing any partial copy and its entry in the download list) and show it in the viewer instead. For other downloads, the extension only checks whether they are a local .xpt file and leaves them alone.</li>
             </ul>
-            <p>While the feature is on, a small script runs on local .html and .xml pages (such as define.xml) only to notice clicks on links to .xpt files. It reads nothing else from those pages. "Turn off" in the viewer removes these permissions.</p>
+            <p>While the feature is on, a small script runs on local .html and .xml pages (such as define.xml) only to notice clicks on links to .xpt files. It reads nothing else from those pages. "Turn off" in the viewer removes these permissions. You can also turn off "Allow access to file URLs" on the browser's extension page.</p>
             <h2>What leaves your device</h2>
             <p>Nothing is sent to us automatically. The extension's page blocks network requests. Data leaves the viewer only when you choose:</p>
             <ul>
                 <li><strong>Export CSV:</strong> your browser saves a CSV file where you choose. What you do with that file afterwards (email it, upload it) is up to you.</li>
+                <li><strong>Pre-check report:</strong> "Copy" puts it on your clipboard; "Save as CSV" saves a file where you choose.</li>
                 <li><strong>Links:</strong> the "Zinger Software" and "Rate it in the store" links open a web page in a new tab only when you click them.</li>
                 <li>Your browser updates the extension through the Chrome Web Store or Microsoft Edge Add-ons.</li>
             </ul>
