@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="../../assets/analytics.js"></script>
     <title>XPT Viewer Privacy Policy | Zinger Software Solutions</title>
-    <meta name="description" content="Privacy policy for the XPT Viewer browser extension: files are read on your computer; no permissions, no network requests, no analytics.">
+    <meta name="description" content="Privacy policy for the XPT Viewer browser extension: files are read on your computer; no network requests, no analytics; optional local-file access only if you turn it on.">
     <link rel="canonical" href="https://zingersoftwaresolutions.com/xpt-viewer/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Zinger Software Solutions">
     <meta property="og:title" content="XPT Viewer Privacy Policy | Zinger Software Solutions">
-    <meta property="og:description" content="Privacy policy for the XPT Viewer browser extension: files are read on your computer; no permissions, no network requests, no analytics.">
+    <meta property="og:description" content="Privacy policy for the XPT Viewer browser extension: files are read on your computer; no network requests, no analytics; optional local-file access only if you turn it on.">
     <meta property="og:url" content="https://zingersoftwaresolutions.com/xpt-viewer/privacy/">
     <meta name="theme-color" content="#0a1020">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='8' fill='%230f1a30'/%3E%3Cpath d='M10 10.5h12L10 21.5h12' fill='none' stroke='%234ecdc4' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -47,25 +47,33 @@
 
         <section class="section">
         <div class="container"><div class="prose">
-            <p class="meta">Effective date: December 6, 2026</p>
+            <p class="meta">Effective date: December 6, 2026. Updated for version 0.2: December 8, 2026.</p>
 
             <p><strong>Who we are.</strong> XPT Viewer is a free browser extension published by Zinger Software Solutions, Inc., Apex, North Carolina, USA ("we"). Contact: <a href="mailto:privacy@zingersoftwaresolutions.com">privacy@zingersoftwaresolutions.com</a>.</p>
 
             <h2>Summary</h2>
-            <p>XPT Viewer opens the SAS transport (.xpt) files you choose and shows them inside your browser. It sends nothing to us automatically. It asks for no browser permissions, makes no network requests, and has no analytics, telemetry, advertising, crash reporting or license server.</p>
+            <p>XPT Viewer opens the SAS transport (.xpt) files you choose and shows them inside your browser. It sends nothing to us automatically. It makes no network requests and has no analytics, telemetry, advertising, crash reporting or license server. It asks for extra browser permissions only if you turn on opening .xpt files from define files and “Open with” (see below).</p>
 
             <h2>What the extension processes, and where</h2>
             <ul>
-                <li><strong>Files you open.</strong> Only the files you drop on the viewer page or pick with "Open .xpt files". The file is read and shown inside the extension page in your browser, on your computer. It is not sent to us or to anyone else.</li>
-                <li><strong>Nothing is stored.</strong> The extension keeps no copy of your files and does not use browser storage, cookies or tracking. Closing the viewer tab clears the data from memory.</li>
+                <li><strong>Files you open.</strong> The files you drop on the viewer page or pick with "Open .xpt files". If you turn on the optional define-file feature, also the local .xpt files you click in a define.xml or define.html saved on your computer, or open with “Open with” Chrome or Edge. The file is read and shown inside the extension page in your browser, on your computer. It is not sent to us or to anyone else.</li>
+                <li><strong>Submission pre-check.</strong> Runs inside the viewer page on your computer. The report leaves the page only if you click "Copy" or "Save as CSV".</li>
+                <li><strong>Nothing of yours is stored.</strong> The extension keeps no copy of your files and uses no cookies or tracking. Closing the viewer tab clears the data from memory. In the browser's local storage on your computer it keeps only how many times files were opened and whether you dismissed the "Rate it" link.</li>
                 <li><strong>No access to your browsing.</strong> The extension has no permissions to read websites, tabs or your browsing history.</li>
             </ul>
 
+            <h2>Optional permissions (off until you turn them on)</h2>
+            <p>The feature “Open .xpt files from define files and Open with” is off when you install XPT Viewer. When you click "Turn on", your browser asks you to allow:</p>
+            <ul>
+                <li><strong>Access to files on your computer</strong> (together with the browser's "Allow access to file URLs" switch, which you turn on yourself), so the viewer can read the local .xpt file you clicked or opened.</li>
+                <li><strong>"Manage your downloads"</strong>, used only to stop the browser downloading a local .xpt file and show it in the viewer instead. Other downloads are not touched or read.</li>
+            </ul>
+            <p>While the feature is on, a small script runs on local .html and .xml pages (such as define.xml) only to notice clicks on links to .xpt files. It reads nothing else from those pages. "Turn off" in the viewer removes these permissions.</p>
             <h2>What leaves your device</h2>
             <p>Nothing is sent to us automatically. The extension's page blocks network requests. Data leaves the viewer only when you choose:</p>
             <ul>
                 <li><strong>Export CSV:</strong> your browser saves a CSV file where you choose. What you do with that file afterwards (email it, upload it) is up to you.</li>
-                <li><strong>Website link:</strong> the "Zinger Software" link at the bottom of the page opens our website in a new tab only when you click it.</li>
+                <li><strong>Links:</strong> the "Zinger Software" and "Rate it in the store" links open a web page in a new tab only when you click them.</li>
                 <li>Your browser updates the extension through the Chrome Web Store or Microsoft Edge Add-ons.</li>
             </ul>
 
